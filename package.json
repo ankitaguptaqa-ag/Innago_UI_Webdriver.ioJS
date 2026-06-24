@@ -1,0 +1,7 @@
+{
+  "name": "Innago_UI_Webdriver.ioJS",
+  "type": "module",
+  "devDependencies": {
+    "@wdio/cli": "^9.29.0"
+  }
+}
