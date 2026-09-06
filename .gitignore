@@ -2,3 +2,12 @@ node_modules/
 .npm-cache/
 *.log
 .DS_Store
+
+# secrets
+.env
+
+# test output
+allure-results/
+allure-report/
+logs/
+screenshots/
